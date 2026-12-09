@@ -1,0 +1,312 @@
+{
+  "id": "26.24",
+  "sourceUrl": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/",
+  "checkedAt": "2026-12-09T20:05:05.022Z",
+  "sourceBlocks": [
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Akshan"
+      ],
+      "sourceLines": 4,
+      "parsedLines": 4
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Briar"
+      ],
+      "sourceLines": 3,
+      "parsedLines": 3
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Darius"
+      ],
+      "sourceLines": 2,
+      "parsedLines": 2
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Ekko"
+      ],
+      "sourceLines": 2,
+      "parsedLines": 2
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Ivern"
+      ],
+      "sourceLines": 3,
+      "parsedLines": 3
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Kai'Sa"
+      ],
+      "sourceLines": 3,
+      "parsedLines": 3
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Kennen"
+      ],
+      "sourceLines": 4,
+      "parsedLines": 4
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Leona"
+      ],
+      "sourceLines": 1,
+      "parsedLines": 1
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Neeko"
+      ],
+      "sourceLines": 3,
+      "parsedLines": 3
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Nocturne"
+      ],
+      "sourceLines": 3,
+      "parsedLines": 3
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Rumble"
+      ],
+      "sourceLines": 2,
+      "parsedLines": 2
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Ryze"
+      ],
+      "sourceLines": 2,
+      "parsedLines": 2
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Shaco"
+      ],
+      "sourceLines": 3,
+      "parsedLines": 3
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Vayne"
+      ],
+      "sourceLines": 1,
+      "parsedLines": 1
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Wukong"
+      ],
+      "sourceLines": 2,
+      "parsedLines": 2
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Xayah"
+      ],
+      "sourceLines": 1,
+      "parsedLines": 1
+    },
+    {
+      "section": "patch-champions",
+      "headings": [
+        "Ziggs"
+      ],
+      "sourceLines": 2,
+      "parsedLines": 2
+    },
+    {
+      "section": "patch-items",
+      "headings": [
+        "Iceborn Gauntlet"
+      ],
+      "sourceLines": 1,
+      "parsedLines": 1
+    }
+  ],
+  "sections": {
+    "champions": [
+      {
+        "name": "Akshan",
+        "records": 4
+      },
+      {
+        "name": "Briar",
+        "records": 3
+      },
+      {
+        "name": "Darius",
+        "records": 2
+      },
+      {
+        "name": "Ekko",
+        "records": 2
+      },
+      {
+        "name": "Ivern",
+        "records": 3
+      },
+      {
+        "name": "Kai'Sa",
+        "records": 3
+      },
+      {
+        "name": "Kennen",
+        "records": 4
+      },
+      {
+        "name": "Leona",
+        "records": 1
+      },
+      {
+        "name": "Neeko",
+        "records": 3
+      },
+      {
+        "name": "Nocturne",
+        "records": 3
+      },
+      {
+        "name": "Rumble",
+        "records": 2
+      },
+      {
+        "name": "Ryze",
+        "records": 2
+      },
+      {
+        "name": "Shaco",
+        "records": 3
+      },
+      {
+        "name": "Vayne",
+        "records": 1
+      },
+      {
+        "name": "Wukong",
+        "records": 2
+      },
+      {
+        "name": "Xayah",
+        "records": 1
+      },
+      {
+        "name": "Ziggs",
+        "records": 2
+      }
+    ],
+    "items": [
+      {
+        "name": "Iceborn Gauntlet",
+        "records": 1
+      }
+    ],
+    "systems": []
+  },
+  "normalized": {
+    "champions": [
+      {
+        "id": "Akshan",
+        "records": 4
+      },
+      {
+        "id": "Briar",
+        "records": 3
+      },
+      {
+        "id": "Darius",
+        "records": 2
+      },
+      {
+        "id": "Ekko",
+        "records": 2
+      },
+      {
+        "id": "Ivern",
+        "records": 3
+      },
+      {
+        "id": "Kaisa",
+        "records": 3
+      },
+      {
+        "id": "Kennen",
+        "records": 4
+      },
+      {
+        "id": "Leona",
+        "records": 1
+      },
+      {
+        "id": "Neeko",
+        "records": 3
+      },
+      {
+        "id": "Nocturne",
+        "records": 3
+      },
+      {
+        "id": "Rumble",
+        "records": 2
+      },
+      {
+        "id": "Ryze",
+        "records": 2
+      },
+      {
+        "id": "Shaco",
+        "records": 3
+      },
+      {
+        "id": "Vayne",
+        "records": 1
+      },
+      {
+        "id": "MonkeyKing",
+        "records": 2
+      },
+      {
+        "id": "Xayah",
+        "records": 1
+      },
+      {
+        "id": "Ziggs",
+        "records": 2
+      }
+    ],
+    "items": [
+      {
+        "name": "Iceborn Gauntlet",
+        "records": 1
+      }
+    ],
+    "systems": []
+  },
+  "exclusions": {},
+  "overrides": null,
+  "unparsed": []
+}

@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "id": "26.24",
+  "assetVersion": "16.24.1",
+  "releaseDate": "2026-12-08",
+  "sourceUrl": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/",
+  "ingestedAt": "2026-12-09T20:05:05.022Z",
+  "champions": [
+    {
+      "championId": "Akshan",
+      "classification": "adjustment",
+      "summary": "Akshan has been sitting at a fairly low pick rate, and has moved entirely off of on-hit itemizations despite having a kit that looks like it should be great with them.",
+      "abilities": [
+        {
+          "ability": "E",
+          "name": "Heroic Swing",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Damage",
+              "before": "8 / 16 / 24 / 32 / 40 (+25% AD) x (1 + .3 per 100% bonus AS)",
+              "after": "12 / 21 / 30 / 39 / 48 (+25% AD) x (1 + .3 per 100% bonus AS)",
+              "direction": "neutral"
+            },
+            {
+              "kind": "numeric",
+              "label": "On-Hit and On-Attack Effects",
+              "before": "25% Damage",
+              "after": "30% Damage",
+              "direction": "neutral"
+            },
+            {
+              "kind": "prose",
+              "label": "Bug Fix",
+              "text": "Hurricane no longer ignores this damage reduction"
+            }
+          ]
+        },
+        {
+          "ability": "R",
+          "name": "Comeuppance",
+          "changes": [
+            {
+              "kind": "prose",
+              "label": "Bullets",
+              "text": "Apply On-Hit and On-Attack effects at 30% Damage (5 / 6 / 7 bullets)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Briar",
+      "classification": "adjustment",
+      "summary": "Briar has been one of the winningest jungles through average elos for a while now, so we are going to target a couple different sources of her damage output this patch.",
+      "abilities": [
+        {
+          "ability": "Q",
+          "name": "Head Rush",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Damage",
+              "before": "60 / 85 / 110 / 135 / 160 (+80% bonus AD) (+60% AP)",
+              "after": "60 / 85 / 110 / 135 / 160 (+60% bonus AD) (+60% AP)",
+              "direction": "neutral"
+            }
+          ]
+        },
+        {
+          "ability": "E",
+          "name": "Chilling Scream",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Wall Damage",
+              "before": "140 / 215 / 290 / 365 / 440 (+240% bonus AD) (+240% AP)",
+              "after": "120 / 185 / 250 / 315 / 380 (+200% bonus AD) (+240% AP)",
+              "direction": "neutral"
+            },
+            {
+              "kind": "numeric",
+              "label": "Maximum Damage",
+              "before": "220 / 330 / 440 / 550 / 660 (+340% bonus AD) (+340% AP)",
+              "after": "200 / 300 / 400 / 500 / 600 (+300% bonus AD) (+340% AP)",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Darius",
+      "classification": "adjustment",
+      "summary": "Dario chop man was overbuffed a bit with the Q cooldown change a few patches ago.",
+      "abilities": [
+        {
+          "ability": "passive",
+          "name": "Hemorrhage",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Bleed Damage per Stack",
+              "before": "13 - 30 (+30% bonus AD)",
+              "after": "13 - 30 (+25% bonus AD)",
+              "direction": "neutral"
+            },
+            {
+              "kind": "numeric",
+              "label": "Maximum Bleed Damage",
+              "before": "65 - 150 (+150% bonus AD)",
+              "after": "65 - 150 (+125% bonus AD)",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Ekko",
+      "classification": "adjustment",
+      "summary": "Ekko mid's win rate has climbed pretty high, and his ban rate is catching up quickly behind him.",
+      "abilities": [
+        {
+          "ability": "base",
+          "name": "Base Stats",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Mana Growth",
+              "before": "70 / Level",
+              "after": "60 / Level",
+              "direction": "neutral"
+            },
+            {
+              "kind": "numeric",
+              "label": "Health Regeneration per 5",
+              "before": "9 + .9 / Level",
+              "after": "8 + .9 / Level",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Ivern",
+      "classification": "buff",
+      "summary": "Ivern's most often played as a pocket pick, so his performance looks better than it actually is.",
+      "abilities": [
+        {
+          "ability": "Q",
+          "name": "Rootcaller",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Ability Power Ratio",
+              "before": "70%",
+              "after": "80%",
+              "direction": "buff"
+            }
+          ]
+        },
+        {
+          "ability": "W",
+          "name": "Brushmaker",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Self On-Hit Damage",
+              "before": "20 / 27.5 / 35 / 42.5 / 50 + 20% AP",
+              "after": "20 / 30 / 40 / 50 / 60 + 30% AP",
+              "direction": "neutral"
+            }
+          ]
+        },
+        {
+          "ability": "E",
+          "name": "Triggerseed",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Shield",
+              "before": "75 / 115 / 155 / 195 / 235 + 50% AP",
+              "after": "75 / 110 / 145 / 180 / 215 + 60% AP",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Kaisa",
+      "classification": "adjustment",
+      "summary": "Kai'Sa has been one of the main meta staple ADCs in solo queue for a long while now, so we're hitting one of her core damage sources just a bit to help with the diversity in the lane.",
+      "abilities": [
+        {
+          "ability": "Q",
+          "name": "Icathian Rain",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Damage",
+              "before": "40 / 55 / 70 / 85 / 100 (+55% bonus AD) (+20% AP)",
+              "after": "35 / 50 / 65 / 80 / 95 (+55% bonus AD) (+15% AP)",
+              "direction": "neutral"
+            },
+            {
+              "kind": "numeric",
+              "label": "Maximum Non-Evolved Single Target Damage",
+              "before": "90 / 123.75 / 157.5 / 191.25 / 225 (+123.75% bonus AD) (+45% AP)",
+              "after": "78.75 / 112.5 / 146.25 / 180 / 213.75 (+123.75% bonus AD) (+33.75% AP)",
+              "direction": "neutral"
+            },
+            {
+              "kind": "numeric",
+              "label": "Maximum Evolved Single Target Damage",
+              "before": "150 / 206.25 / 262.5 / 318.75 / 375 (+206.25% bonus AD) (+75% AP)",
+              "after": "131.25 / 187.5 / 243.75 / 300 / 356.25 (+206.25% bonus AD) (+56.25% AP)",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Kennen",
+      "classification": "buff",
+      "summary": "Kennen is overall feeling quite weak, so we're looking to buff both his AP and attack-focused playstyles.",
+      "abilities": [
+        {
+          "ability": "E",
+          "name": "Lightning Rush",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Attack Speed Duration",
+              "before": "4",
+              "after": "5",
+              "direction": "buff"
+            },
+            {
+              "kind": "numeric",
+              "label": "Attack Speed Buff",
+              "before": "50 / 60 / 70 / 80 / 90%",
+              "after": "50 / 65 / 80 / 95 / 110%",
+              "direction": "buff"
+            }
+          ]
+        },
+        {
+          "ability": "R",
+          "name": "Slicing Maelstrom",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Damage per Hit",
+              "before": "40 / 80 / 120",
+              "after": "50 / 85 / 120",
+              "direction": "buff"
+            },
+            {
+              "kind": "numeric",
+              "label": "Maximum Damage",
+              "before": "300 / 600 / 900",
+              "after": "375 / 637.5 / 900",
+              "direction": "buff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Leona",
+      "classification": "nerf",
+      "summary": "Leona is sitting above almost every tank support option by a pretty large margin.",
+      "abilities": [
+        {
+          "ability": "base",
+          "name": "Base Stats",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Armor",
+              "before": "43",
+              "after": "38",
+              "direction": "nerf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Neeko",
+      "classification": "adjustment",
+      "summary": "Neeko's been feeling on the weaker side, even for her most dedicated mains.",
+      "abilities": [
+        {
+          "ability": "base",
+          "name": "Base Stats",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Attack Speed Ratio",
+              "before": ".67",
+              "after": ".7",
+              "direction": "neutral"
+            }
+          ]
+        },
+        {
+          "ability": "W",
+          "name": "Shapesplitter",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "On-Hit Damage",
+              "before": "30 / 65 / 100 / 135 / 170 (+60% AP)",
+              "after": "30 / 65 / 100 / 135 / 170 (+60% AP) (+30% bonus AD)",
+              "direction": "neutral"
+            }
+          ]
+        },
+        {
+          "ability": "E",
+          "name": "Tangle-Barbs",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Minimum Root Duration",
+              "before": ".7 / .9 / 1.1 / 1.3 / 1.5s",
+              "after": ".9 / 1.1 / 1.3 / 1.5 / 1.7s",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Nocturne",
+      "classification": "buff",
+      "summary": "Nocturne has really felt the repercussions of his high pro presence, so we're giving him some buffs to compensate.",
+      "abilities": [
+        {
+          "ability": "base",
+          "name": "Base Stats",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Attack Damage Growth",
+              "before": "2.6",
+              "after": "3",
+              "direction": "buff"
+            },
+            {
+              "kind": "numeric",
+              "label": "Armor Growth",
+              "before": "4.2",
+              "after": "4.6",
+              "direction": "buff"
+            },
+            {
+              "kind": "numeric",
+              "label": "Magic Resistance Growth",
+              "before": "1.55",
+              "after": "2.05",
+              "direction": "buff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Rumble",
+      "classification": "adjustment",
+      "summary": "Rumble has been a staple pick in pro play while underperforming for everyone else.",
+      "abilities": [
+        {
+          "ability": "R",
+          "name": "The Equalizer",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Damage per 0.25 Seconds",
+              "before": "30 / 50 / 70 (+10% AP)",
+              "after": "30 / 50 / 70 (+12% AP)",
+              "direction": "neutral"
+            },
+            {
+              "kind": "numeric",
+              "label": "Maximum Damage",
+              "before": "600 / 1000 / 1400 (+200% AP)",
+              "after": "600 / 1000 / 1400 (+240% AP)",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Ryze",
+      "classification": "buff",
+      "summary": "Ryze is one of mid lane's worst-performing mages at the present and we'd like him to be viable, especially as a late game carry.",
+      "abilities": [
+        {
+          "ability": "Q",
+          "name": "Overload",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Ability Power Ratio",
+              "before": "55%",
+              "after": "60%",
+              "direction": "buff"
+            }
+          ]
+        },
+        {
+          "ability": "E",
+          "name": "Spell Flux",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Ability Power Ratio",
+              "before": "50%",
+              "after": "60%",
+              "direction": "buff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Shaco",
+      "classification": "nerf",
+      "summary": "AP Shaco performs substantially better than AD Shaco and is one of the strongest builds in the game, so we're here to nerf its damage output, compensating AD Shaco in the process.",
+      "abilities": [
+        {
+          "ability": "passive",
+          "name": "Backstab",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Two-Shiv Poison Bonus Damage",
+              "before": "15 - 50 + 10% AP",
+              "after": "15 - 30 + 10% AP + 10% bonus AD",
+              "direction": "neutral"
+            }
+          ]
+        },
+        {
+          "ability": "W",
+          "name": "Jack-in-the-Box",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Multi-Target Ability Power Ratio",
+              "before": "12%",
+              "after": "10%",
+              "direction": "nerf"
+            },
+            {
+              "kind": "numeric",
+              "label": "Single-Target Ability Power Ratio",
+              "before": "18%",
+              "after": "15%",
+              "direction": "nerf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Vayne",
+      "classification": "adjustment",
+      "summary": "We've been careful around Vayne buffs for a while now, and with a relatively weak showing at worlds we feel comfortable that we can buff her without pushing top over the… top.",
+      "abilities": [
+        {
+          "ability": "Q",
+          "name": "Tumble",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Bonus Damage",
+              "before": "75 / 85 / 95 / 105 / 115% AD (+50% AP)",
+              "after": "85 / 95 / 105 / 115 / 125% AD (+50% AP)",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "MonkeyKing",
+      "classification": "nerf",
+      "summary": "Wukong has been running the rift ever since his buffs in 26.10.",
+      "abilities": [
+        {
+          "ability": "W",
+          "name": "Decoy",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Clone Damage",
+              "before": "40 / 45 / 50 / 55 / 60%",
+              "after": "35 / 40 / 45 / 50 / 55%",
+              "direction": "nerf"
+            }
+          ]
+        },
+        {
+          "ability": "R",
+          "name": "Cyclone",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Cooldown",
+              "before": "130 / 110 / 90",
+              "after": "130 / 120 / 110",
+              "direction": "nerf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Xayah",
+      "classification": "adjustment",
+      "summary": "Xayah has crept up in pick and ban rate gradually as players have taken her to the top of the ADC pool.",
+      "abilities": [
+        {
+          "ability": "base",
+          "name": "Base Stats",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Attack Damage Growth",
+              "before": "3.5 / Level",
+              "after": "3 / Level",
+              "direction": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "championId": "Ziggs",
+      "classification": "buff",
+      "summary": "It's good to have dreams.",
+      "abilities": [
+        {
+          "ability": "base",
+          "name": "Base Stats",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Mana",
+              "before": "480 + 23.5 / Level",
+              "after": "420 + 40 / Level",
+              "direction": "neutral"
+            }
+          ]
+        },
+        {
+          "ability": "W",
+          "name": "Satchel Charge",
+          "changes": [
+            {
+              "kind": "numeric",
+              "label": "Base Damage",
+              "before": "70 / 105 / 140 / 175 / 210",
+              "after": "70 / 115 / 160 / 205 / 250",
+              "direction": "buff"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "name": "Iceborn Gauntlet",
+      "classification": "buff",
+      "changes": [
+        {
+          "kind": "numeric",
+          "label": "Ability Haste",
+          "before": "15",
+          "after": "20",
+          "direction": "buff"
+        }
+      ]
+    }
+  ],
+  "systems": []
+}
